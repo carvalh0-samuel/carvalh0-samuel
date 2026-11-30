@@ -42,9 +42,3 @@
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=FCC624)
 
 ---
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carvalh0-samuel&layout=compact&langs_count=6&theme=dark&bg_color=0D1117&border_color=30363D" />
-</div>
