@@ -4,6 +4,7 @@
 
 **Computer Science Student | Software Developer & IT Intern**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-333333?style=for-the-badge&logo=githubpages&logoColor=white)](https://carvalh0-samuel.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carvalh0-samuel)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carvalh0-samuel)
 
@@ -16,6 +17,7 @@
 - 🎓 **Bachelor's in Computer Science** — Graduating in **2026** (Brasília, Brazil)
 - 💼 **IT Intern at CAU/BR** *(Conselho de Arquitetura e Urbanismo do Brasil)* — Providing technical support and system administration (SEI & SoftExpert Suite)
 - 📱 **Mobile & Full-Stack Development** — Building cross-platform mobile applications with **React Native & Expo**
+- 🌐 **Portfolio & Projects** — Check out my work at [carvalh0-samuel.github.io/Portfolio](https://carvalh0-samuel.github.io/Portfolio/)
 
 ---
 
